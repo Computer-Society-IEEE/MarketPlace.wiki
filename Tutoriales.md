@@ -16,6 +16,7 @@ _desade la terminal cmd_
 * npx create-expo-app MarketPlaceUD (crea el proyecto react)
 * cd MarketPlaceUD (entra al proyecto)
 * npx expo start (inicia el servidor y abre el qr para ser escaneado en la app expo go)
+* crl + c (cierra el servidor de react)
 
 
 
