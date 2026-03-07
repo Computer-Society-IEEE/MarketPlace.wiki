@@ -1,6 +1,4 @@
 # Tutoriales react 
-***
-
 ### instalacion y basicos  
 https://www.youtube.com/watch?v=wGxDfSWC4Ww&t=492s (web)
 
@@ -18,5 +16,12 @@ _desade la terminal cmd_
 * npx expo start (inicia el servidor y abre el qr para ser escaneado en la app expo go)
 * crl + c (cierra el servidor de react)
 
+***
+
+# Tutoriales Bases de datos
+### instalacion
+https://www.youtube.com/watch?v=w9ax9-s2jbE&t=23s (postgresql)
+
+https://www.youtube.com/watch?v=eKXIxSZrJfw (mongoDB)
 
 
