@@ -10,7 +10,7 @@ https://www.youtube.com/watch?v=9bmd15UgWtM (ts native)
 
 https://www.youtube.com/watch?v=FRpLxVuIhSw (CRUD)
 
-_desade la terminal cmd_
+_desde la terminal cmd_
 
 * cd MarketPlaceFolder (entrar a la carpeta del proyecto)
 * npx create-expo-app MarketPlaceUD (crea el proyecto react)
