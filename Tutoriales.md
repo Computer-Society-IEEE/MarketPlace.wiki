@@ -8,6 +8,8 @@ https://www.youtube.com/watch?v=8GTaO9XhA5M (js native)
 
 https://www.youtube.com/watch?v=9bmd15UgWtM (ts native)
 
+https://www.youtube.com/watch?v=FRpLxVuIhSw (CRUD)
+
 _desade la terminal cmd_
 
 * cd MarketPlaceFolder (entrar a la carpeta del proyecto)
