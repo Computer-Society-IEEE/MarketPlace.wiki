@@ -11,9 +11,13 @@ https://www.figma.com/design/j7SP6MoafOjVzuCaxhjGrH/Untitled?node-id=0-1&t=Kde6A
 ### Arquitectura
 [Propuesta_chazapp.pdf](https://github.com/user-attachments/files/25988468/Propuesta_chazapp.pdf)
 marketplace-app/
+
 ├── frontend/
+
 │   ├── public/
+
 │   ├── src/
+
 │   │   ├── assets/
 │   │   ├── components/
 │   │   ├── pages/
