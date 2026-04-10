@@ -11,4 +11,4 @@ https://www.figma.com/design/j7SP6MoafOjVzuCaxhjGrH/Untitled?node-id=0-1&t=Kde6A
 ### Arquitectura
 [Propuesta_chazapp.pdf](https://github.com/user-attachments/files/25988468/Propuesta_chazapp.pdf)
 
-[distro(1).txt](https://github.com/user-attachments/files/25988493/distro.1.txt)
+[distro.2.txt](https://github.com/user-attachments/files/26620723/distro.2.txt)
