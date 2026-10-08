@@ -14,19 +14,19 @@ _desde la terminal cmd_
 
 * Crear la carpeta raíz del proyecto: mkdir marketplace-app
 
-* 2. Entrar a la carpeta raíz: cd marketplace-app
+* Entrar a la carpeta raíz: cd marketplace-app
 
-* 3. Crear el frontend con Expo: npx create-expo-app@latest frontend
+* Crear el frontend con Expo: npx create-expo-app@latest frontend
 
-* 4. Entrar al frontend: cd frontend
+* Entrar al frontend: cd frontend
 
-* 5. Instalar Three.js y React Three Fiber: npm install three @react-three/fiber
+* Instalar Three.js y React Three Fiber: npm install three @react-three/fiber
 
-* 6. Instalar Expo GL: npx expo install expo-gl
+* Instalar Expo GL: npx expo install expo-gl
 
-* 7. Iniciar el servidor de desarrollo: npx expo start
+* Iniciar el servidor de desarrollo: npx expo start
 
-* 8. Detener el servidor: Ctrl + C
+* Detener el servidor: Ctrl + C
 
 ***
 
